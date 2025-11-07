@@ -1,0 +1,2 @@
+C:/Users/BS/Desktop/notice_board/android/app/.cxx/Debug/522y03z6/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/BS/Desktop/notice_board/android/app/.cxx/Debug/522y03z6/x86_64/CMakeFiles/rebuild_cache.dir

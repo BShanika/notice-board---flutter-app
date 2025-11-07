@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "771385971881",
+    "firebase_url": "https://noticeboard-dfc51-default-rtdb.firebaseio.com",
+    "project_id": "noticeboard-dfc51",
+    "storage_bucket": "noticeboard-dfc51.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:771385971881:android:a3026bcc739342482505b8",
+        "android_client_info": {
+          "package_name": "com.example.notice_board"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_aWnIwQnjnips1XDA2a2XohBva-9ib8c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
